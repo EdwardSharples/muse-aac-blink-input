@@ -1,0 +1,6 @@
+muselsl
+pylsl
+numpy
+pyautogui
+scipy
+pygame
