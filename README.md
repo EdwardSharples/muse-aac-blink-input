@@ -2,7 +2,9 @@
 
 Blink-based switch input for AAC (augmentative and alternative communication) devices, using a consumer Muse 2 EEG headset. It detects deliberate blinks in real time and uses them to confirm selections in Tobii Dynavox TD Snap, as an alternative to dwell selection.
 
-![Demo: blink selection in TD Snap](media/demo.gif)
+![Demo: blink detection script running and muselsl view](media/demo.gif)
+
+![Demo: blink selection in TD Snap](media/demo2.gif)
 
 ## The idea
 
